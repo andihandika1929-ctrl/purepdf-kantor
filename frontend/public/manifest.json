@@ -1,0 +1,25 @@
+{
+  "background_color": "#fafafa",
+  "description": "Convert, compress, edit, merge, split, and analyze PDF files with zero cloud storage. 21 free client-side tools and 5 advanced PRO AI tools.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any maskable",
+      "sizes": "192x192",
+      "src": "/icons/icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any maskable",
+      "sizes": "512x512",
+      "src": "/icons/icon-512.png",
+      "type": "image/png"
+    }
+  ],
+  "name": "PurePDF \u2014 Fast, Clean & Private Online PDF Tools",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "PurePDF",
+  "start_url": "/",
+  "theme_color": "#ff3700"
+}
